@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Feed</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>Welcome, <span id="username"></span></h2>
+        <button onclick="logout()">Logout</button>
+    </header>
+
+    <!-- SEARCH BAR -->
+    <input 
+        type="text"
+        id="searchBar"
+        placeholder="Search posts..."
+        onkeyup="searchPosts()"
+        class="search-input"
+    />
+
+    <main>
+        <section class="create-post">
+            <h3>Create Post</h3>
+            <textarea id="postText" placeholder="What's on your mind?"></textarea>
+            <input type="text" id="postImage" placeholder="Image URL (optional)">
+            <button onclick="createPost()">Post</button>
+        </section>
+
+        <section class="feed">
+            <h3>Feed</h3>
+            <div id="postsContainer"></div>
+        </section>
+    </main>
+    
+    <script src="assets/js/feed.js"></script>
+
+</body>
+</html>
